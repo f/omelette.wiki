@@ -1,1 +1,1 @@
-[google](http://example.com)
+[](http://example.com)
